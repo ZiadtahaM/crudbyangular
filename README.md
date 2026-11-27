@@ -1,5 +1,7 @@
 # Crudbyangular
 
+A small Angular 17 CRUD practice project.
+
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.8.
 
 ## Development server
